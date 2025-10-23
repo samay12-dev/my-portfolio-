@@ -1,0 +1,450 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100%;
+  background: linear-gradient(to right, #000000, #0f2027, #203a43, #2c5364);
+  background-repeat: no-repeat;
+  background-size: cover;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* ----------------- HEADER ----------------- */
+header {
+  padding: 20px;
+  border-bottom: 2px solid whitesmoke;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(6px);
+}
+
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#logo {
+  color: purple;
+  font-size: 28px;
+  font-weight: 700;
+  font-family: cursive;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: beige;
+  text-decoration: none;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: purple;
+  background-color: beige;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-family: cursive;
+}
+
+/* ----------------- MAIN SECTION ----------------- */
+main {
+  color: white;
+  text-align: center;
+  margin-top: 100px;
+}
+
+#h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+#color {
+  color: purple;
+  font-family: cursive;
+  font-weight: 700;
+}
+
+#h2 {
+  margin-bottom: 40px;
+  font-size: 26px;
+}
+
+#further p {
+  color: white;
+  font-size: 22px;
+  margin-top: 20px;
+}
+
+.bt1, .bt2 {
+  background-color: purple;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin: 10px;
+  transition: 0.3s ease;
+  border: none;
+}
+
+.bt1 a, .bt2 a {
+  text-decoration: none;
+  color: white;
+  font-family: cursive;
+}
+
+.bt1:hover, .bt2:hover {
+  background-color: #b17ee8;
+  transform: scale(1.05);
+}
+
+/* ----------------- ABOUT SECTION ----------------- */
+#about {
+  padding: 60px 80px;
+  text-align: center;
+  border-top: 2px solid white;
+}
+
+#about h2 {
+  color: purple;
+  font-size: 39px;
+  font-family: cursive;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+#about p {
+  color: beige;
+  font-size: 22px;
+  margin: 15px 0;
+}
+
+#about strong {
+  color: purple;
+  font-family: cursive;
+}
+
+.button {
+  background-color: purple;
+  font-size: 18px;
+  padding: 12px 20px;
+  border: none;
+  margin: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background-color: #b17ee8;
+  transform: scale(1.05);
+}
+
+.button a {
+  color: white;
+  text-decoration: none;
+  font-family: cursive;
+}
+
+/* ----------------- SKILLS SECTION ----------------- */
+#skills {
+  text-align: center;
+  padding: 60px 30px;
+  color: white;
+}
+
+#skills h2 {
+  color: purple;
+  font-size: 39px;
+  font-family: cursive;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 2px solid beige;
+  border-radius: 12px;
+  width: 300px;
+  padding: 20px;
+  transition: 0.3s ease;
+  box-shadow: 0 0 10px rgba(128, 0, 128, 0.3);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px rgba(128, 0, 128, 0.7);
+}
+
+.card img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  color: beige;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #ddd;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+/* ----------------- RESPONSIVE ----------------- */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+  }
+  
+
+    /* Thumb styling */
+    .slider {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 12px;
+  background: purple;
+  border: 2px solid gold;
+  border-radius: 15px;
+  outline: none;
+  box-shadow: 0 0 15px rgba(128, 0, 128, 0.6);
+  animation: glow 2s infinite alternate;
+  cursor: not-allowed;
+}
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  .skills-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+footer{
+  position: fixed;
+  background-color: black;
+  color: beige;
+}
+#Certification{
+  display: flex;
+  flex-direction: column;
+ align-items: center;
+ justify-content: space-between;
+}
+#Certification h2{
+  color: purple;
+  font-size: 39px;
+  font-family: cursive;
+  font-weight: 600;
+  margin-bottom: 40px;
+
+}
+#Certification ul li{
+  color: white;
+  font-family: cursive;
+   border: 2px solid beige;
+    padding: 24px;
+    margin-right: 10px;
+    box-shadow: #b17ee8;
+    height: 40px;
+    list-style: none;
+    height: 150px;
+    width: 140px;
+      background: rgba(174, 174, 164, 0.127);
+      border-radius: 8px ;
+    text-align: center;
+}
+#Certification ul{
+ display: grid;
+ grid-template-columns: repeat(4,1fr);
+box-shadow: purple;
+
+ justify-content: center;
+ align-items: center;
+ margin-bottom: 10px;
+  
+}
+#Certification{
+  border: 2px solid white;
+  border-radius: 4px;
+  
+}
+#Certification ul li:hover{
+  transform:  translateY(-10px);
+  animation: glow 2s infinite alternate;
+}
+#Projects h2{
+   color: purple;
+  font-size: 39px;
+  font-family: cursive;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+#Projects h2{
+    transform:  translateY(-10px);
+          background: rgba(230, 230, 250, 0.127);
+}
+#Projects{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+align-items: center;
+}
+#Projects ul li{
+  color: white;
+  font-family: cursive;
+  font-size: 25px;
+}
+#Projects{
+    border: 2px solid white;
+
+}
+#Projects ul{
+  list-style-type:arrow;
+  
+}
+#Projects{
+  border-bottom:2px solid white;
+
+}
+#Projects{
+  opacity: 0.5;
+}
+#Certification{
+  opacity: 0.5;
+}
+/* ----------------- FIXED FOOTER ----------------- */
+
+
+/* ----------------- FOOTER ----------------- */
+footer {
+  background: linear-gradient(to right, #000000, #0f2027, #203a43, #2c5364);
+  color: white;
+  padding: 50px 80px 20px 80px;
+  border-top: 2px solid purple;
+  text-align: center;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-logo {
+  color: white;
+  font-family: cursive;
+  font-size: 28px;
+}
+
+.footer-logo span {
+  color: purple;
+  font-weight: 700;
+}
+
+.footer-left p {
+  margin-top: 10px;
+  color: #ccc;
+  font-size: 16px;
+}
+
+.footer-center h3,
+.footer-right h3 {
+  color: purple;
+  font-family: cursive;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.footer-center ul,
+.footer-right ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-center ul li,
+.footer-right ul li {
+  margin: 8px 0;
+  color: #ddd;
+  font-size: 16px;
+}
+
+.footer-center ul li a {
+  color: #ddd;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-center ul li a:hover {
+  color: purple;
+}
+
+.social-icons {
+  margin-top: 15px;
+}
+
+.social-icons a {
+  color: #b197fc;
+  margin: 0 10px;
+  font-size: 22px;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.social-icons a:hover {
+  color: purple;
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  margin-top: 40px;
+  border-top: 1px solid #444;
+  padding-top: 15px;
+  font-size: 14px;
+  color: #bbb;
+}
+
+.footer-bottom span {
+  color: purple;
+  font-family: cursive;
+}
+
+/* Responsive footer */
+@media (max-width: 768px) {
+  footer {
+    padding: 40px 20px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
